@@ -1,3 +1,20 @@
+- id: doi:10.48550/arXiv.2612.12496
+  type: paper
+  title: 'Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation'
+  authors:
+    - Minwei Zhao
+    - Sitao Fang
+    - Stephen Law
+    - Guangyu Xiang
+    - Dailuo Zhang
+    - Yunlei Su
+    - Jiawang Du
+    - Cai Wu
+  publisher: arXiv
+  date: '2026-12-08'
+  link: https://doi.org/10.48550/arXiv.2612.12496
+  image: images/aaai-2027-gcp-cv-paper.png
+
 - id: 10.1007/978-3-031-43699-4_42
   type: paper
   description: Humans As Sensors in Urban Digital Twins

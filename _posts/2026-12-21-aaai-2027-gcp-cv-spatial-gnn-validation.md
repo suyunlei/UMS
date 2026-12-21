@@ -11,7 +11,7 @@ tags:
 
 UMS's latest research, accepted to the main track of the AAAI Conference on Artificial Intelligence (AAAI 2027), introduces GCP-CV, a graph-context-based spatial cross-validation method for testing how sensitive the evaluation of spatial graph neural networks is to the choice of partition.
 
-The paper, "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation," was authored by Minwei Zhao, Sitao Fang, Stephen Law, Guangyu Xiang, Dailuo Zhang, Yunlei Su, Jiawang Du, and Cai Wu. It is available at https://arxiv.org/abs/2612.12496.
+The paper, "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation," was authored by Minwei Zhao, Sitao Fang, Stephen Law, Guangyu Xiang, Dailuo Zhang, Yunlei Su, Jiawang Du, and Cai Wu. It is available at https://doi.org/10.48550/arXiv.2612.12496.
 
 GCP-CV measures the neighborhood differences between training and test areas before model training, and uses them to select two partitions that are similar in spatial geometry. The study covers four prediction tasks: median housing value in Boston, per-capita prescriptions for anxiety-related medication in London, the poverty rate in India, and county-level homicide rates in the United States. Across 20 pairs of matched partitions, the median discrepancy ratio was 4.19, and 19 of the pairs exceeded a factor of three.
 

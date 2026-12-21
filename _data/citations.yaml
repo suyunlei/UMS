@@ -1,5 +1,20 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.48550/arXiv.2612.12496
+  title: 'Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation'
+  authors:
+  - Minwei Zhao
+  - Sitao Fang
+  - Stephen Law
+  - Guangyu Xiang
+  - Dailuo Zhang
+  - Yunlei Su
+  - Jiawang Du
+  - Cai Wu
+  publisher: arXiv
+  date: '2026-12-08'
+  link: https://doi.org/10.48550/arXiv.2612.12496
+  image: images/aaai-2027-gcp-cv-paper.png
 - id: doi:10.1016/j.scs.2026.107575
   title: Theory-informed and interpretable graph learning for urban commuting flows
   authors:
