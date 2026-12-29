@@ -1,8 +1,7 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
 - id: doi:10.1016/j.compenvurbsys.2026.102582
-  title: Self-governed or neighbor-dependent? A theory-guided graph neural network
-    for parcel-level urban land surface temperature prediction
+  title: 'Self-governed or neighbor-dependent? A theory-guided graph neural network for parcel-level urban land surface temperature prediction'
   authors:
   - Dailuo Zhang
   - Minwei Zhao
@@ -11,10 +10,12 @@
   - Cai Wu
   publisher: Computers, Environment and Urban Systems
   date: '2027-04-01'
-  link: https://doi.org/hcx9v7
+  link: https://doi.org/10.1016/j.compenvurbsys.2026.102582
   orcid: 0000-0002-5578-5525
-  plugin: orcid.py
-  file: orcid-wu-cai.yaml
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  image: images/ceus-flowanchornetwork-land-surface-temperature.png
 - id: doi:10.1007/s12061-026-10107-x
   title: "Connecting Urban Contexts Through Temporal Passenger Flows in Singapore\u2019\
     s Rail System"
