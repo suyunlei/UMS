@@ -1,3 +1,17 @@
+- id: doi:10.1016/j.compenvurbsys.2026.102582
+  type: paper
+  title: 'Self-governed or neighbor-dependent? A theory-guided graph neural network for parcel-level urban land surface temperature prediction'
+  authors:
+    - Dailuo Zhang
+    - Minwei Zhao
+    - Stephen Law
+    - Jiawang Du
+    - Cai Wu
+  publisher: Computers, Environment and Urban Systems
+  date: '2027-04-01'
+  link: https://doi.org/10.1016/j.compenvurbsys.2026.102582
+  image: images/ceus-flowanchornetwork-land-surface-temperature.png
+
 - id: doi:10.48550/arXiv.2612.13178
   type: paper
   title: 'GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer'
