@@ -1,7 +1,8 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
 - id: doi:10.1016/j.compenvurbsys.2026.102582
-  title: 'Self-governed or neighbor-dependent? A theory-guided graph neural network for parcel-level urban land surface temperature prediction'
+  title: Self-governed or neighbor-dependent? A theory-guided graph neural network
+    for parcel-level urban land surface temperature prediction
   authors:
   - Dailuo Zhang
   - Minwei Zhao
