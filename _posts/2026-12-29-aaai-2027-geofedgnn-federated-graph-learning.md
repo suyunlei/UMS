@@ -11,7 +11,7 @@ tags:
 
 UMS's latest research, accepted to the main track of the AAAI Conference on Artificial Intelligence (AAAI 2027), introduces GeoFedGNN, a unified federated graph learning framework that allows institutions to collaboratively train graph neural networks on urban and regional data while keeping their original data local.
 
-The paper, "GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer," was authored by Minwei Zhao, Guangyu Xiang, Zhecheng Shi, Dailuo Zhang, Filip Biljecki, Weiming Zhuang, Qiming Liu, and Cai Wu. It is available at https://arxiv.org/abs/2612.13178.
+The paper, "GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer," was authored by Minwei Zhao, Guangyu Xiang, Zhecheng Shi, Dailuo Zhang, Filip Biljecki, Weiming Zhuang, Qiming Liu, and Cai Wu. It is available at https://doi.org/10.48550/arXiv.2612.13178.
 
 GeoFedGNN describes how urban data are distributed in terms of attribute ownership and spatial ownership. These two dimensions define vertical federation, in which different agencies hold different indicators for the same locations; horizontal federation, in which different jurisdictions hold separate regions; and hybrid federation, which combines both. The distribution of data determines which feature representations or model parameters participants share during training.
 

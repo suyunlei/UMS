@@ -1,5 +1,23 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.48550/arXiv.2612.13178
+  title: 'GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer'
+  authors:
+  - Minwei Zhao
+  - Guangyu Xiang
+  - Zhecheng Shi
+  - Dailuo Zhang
+  - Filip Biljecki
+  - Weiming Zhuang
+  - Qiming Liu
+  - Cai Wu
+  publisher: arXiv
+  date: '2026-12-08'
+  link: https://doi.org/10.48550/arXiv.2612.13178
+  type: paper
+  image: images/aaai-2027-geofedgnn-paper.png
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.compenvurbsys.2026.102582
   title: Self-governed or neighbor-dependent? A theory-guided graph neural network
     for parcel-level urban land surface temperature prediction
